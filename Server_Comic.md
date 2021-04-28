@@ -1,5 +1,3 @@
-{
-"list_server":
 [{
 "id_server":0,
 "id_country":"vn",
@@ -76,4 +74,3 @@
 "link_view_all":"http://truyendoc.info/tinh-nang/truyen-moi-nhat/{{page}}",
 "query_view_all_main":".list_comic > li"
 }]
-}
