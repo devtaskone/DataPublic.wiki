@@ -1,5 +1,6 @@
-[
 {
+"list_server":
+[{
 "id_server":0,
 "id_country":"vn",
 "url_main_server":"http://www.nettruyen.com/",
@@ -74,5 +75,5 @@
 "query_search_main":"ul.list_comic.left > .left",
 "link_view_all":"http://truyendoc.info/tinh-nang/truyen-moi-nhat/{{page}}",
 "query_view_all_main":".list_comic > li"
+}]
 }
-]
