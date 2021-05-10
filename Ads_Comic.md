@@ -1,5 +1,5 @@
 {
-"is_show_ads":"0",
+"is_show_ads":"1",
 "app_id":"ca-app-pub-3940256099942544~3347511713",
 "banner_ad_unit_id":"ca-app-pub-3940256099942544/6300978111"
 }
