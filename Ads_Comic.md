@@ -9,5 +9,6 @@
 "is_show_button_notify":"1",
 "link_btn_notify":"https://play.google.com/store/apps/details?id=com.cloudflare.onedotonedotonedotone",
 "title_btn_notify_en":"Download VPN",
-"title_btn_notify_vi":"Tải xuống VPN"
+"title_btn_notify_vi":"Tải xuống VPN",
+"debug_version":"1.0.8"
 }
