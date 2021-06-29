@@ -11,7 +11,7 @@
 "title_btn_notify_en":"Download VPN",
 "title_btn_notify_vi":"Tải xuống VPN",
 "debug_version":"1.0.8",
-"content_download_debug_ver_vi":"Bản cập nhật app sẽ phát hành sau 1 tuần nữa. Để có thể trải nghiệm app luôn, vui lòng tải app trên Drive!",
+"content_download_debug_ver_vi":"Bản cập nhật app sẽ phát hành sau 1 tuần nữa. Để có thể trải nghiệm app luôn, vui lòng tải xuống và cài đặt phiên bản mới nhất trên Drive!",
 "content_download_debug_ver_en":"App update will be released in 1 week. To be able to experience the app always, please download the app on Drive!",
 "content_btn_download_ver_vi":"Open Drive",
 "content_btn_download_ver_en":"Open Drive",
