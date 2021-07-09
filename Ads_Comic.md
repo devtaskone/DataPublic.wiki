@@ -3,7 +3,7 @@
 "app_id":"ca-app-pub-3940256099942544~3347511713",
 "banner_ad_unit_id":"ca-app-pub-3940256099942544/6300978111",
 "url_app":"https://play.google.com/store/apps/details?id=com.gdl.comics",
-"is_show_notify":"1",
+"is_show_notify":"0",
 "content_notify_vi":"Đã có bản thử nghiệm sửa lỗi liên quan đến mạng di động. Tải ngay tại đây!",
 "content_notify_en":"Mobile network-related bug fixes are available in beta. Download now here!",
 "is_show_button_notify":"1",
