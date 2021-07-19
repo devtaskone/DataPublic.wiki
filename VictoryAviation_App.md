@@ -22,12 +22,15 @@
 		"need_update":0,
 		"list_video":[
 			{
+				"title":"gallery_10",
 				"link":"https://github.com/devtaskone/VideoFly/raw/master/gallery/video_no_des/gallery_10.mp4"
 			},
 			{
+				"title":"gallery_11",
 				"link":"https://github.com/devtaskone/VideoFly/raw/master/gallery/video_no_des/gallery_11.mp4"
 			},
 			{
+				"title":"gallery_12",
 				"link":"https://github.com/devtaskone/VideoFly/raw/master/gallery/video_no_des/gallery_12.mp4"
 			}
 		]},
@@ -142,24 +145,31 @@
 		"need_update":0,
 		"data":[
 			{
+				"title":"",
 				"link":""
 			},
 			{
+				"title":"",
 				"link":""
 			},
 			{
+				"title":"",
 				"link":""
 			},
 			{
+				"title":"",
 				"link":""
 			},
 			{
+				"title":"",
 				"link":""
 			},
 			{
+				"title":"",
 				"link":""
 			},
 			{
+				"title":"",
 				"link":""
 			}
 		]
