@@ -1,6 +1,7 @@
 {
 	"data_version":"1",
 	"social":{
+		"need_update":0,
 		"facebook":{
 			"enable":1,
 			"link":"https://www.facebook.com/flyvictory1970/"
@@ -10,27 +11,27 @@
 			"link":"https://www.youtube.com/channel/UCVLBYaQKcbwarKioJmqJJaA"
 		},
 		"instagram":{
-			"enable":0,
+			"enable":1,
 			"link":"https://www.instagram.com/victoryaviation/"
 		},
 		"linkedin":{
-			"enable":0,
+			"enable":1,
 			"link":"https://www.linkedin.com/in/vaibhav-doshi-a942931b2"
 		}
 	},
 	"video_home":{
-		"need_update":1,
+		"need_update":0,
 		"list_video":[
 			{
-				"title":"gallery_10",
+				"title":"gallery_10.mp4",
 				"link":"https://github.com/devtaskone/VideoFly/raw/master/gallery/video_no_des/gallery_10.mp4"
 			},
 			{
-				"title":"gallery_11",
+				"title":"gallery_11.mp4",
 				"link":"https://github.com/devtaskone/VideoFly/raw/master/gallery/video_no_des/gallery_11.mp4"
 			},
 			{
-				"title":"gallery_12",
+				"title":"gallery_12.mp4",
 				"link":"https://github.com/devtaskone/VideoFly/raw/master/gallery/video_no_des/gallery_12.mp4"
 			}
 		]},
@@ -142,7 +143,7 @@
 		}
 	},
 	"partner":{
-		"need_update":1,
+		"need_update":0,
 		"data":[
 			{
 				"title":"",
