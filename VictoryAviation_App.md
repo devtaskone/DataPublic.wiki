@@ -275,6 +275,10 @@
 			"en":[
 				{
 					"title":"VIETNAM",
+					"coordinates":{
+						"x":"21.0300299",
+						"y":"105.8411105"
+					},
 					"location":"5th Floor, Nos 7 Tran Phu Street Dien Bien Ward, Ba Dinh District, Hanoi City, Vietnam",
 					"list_mail":[
 						{
@@ -308,6 +312,10 @@
 			"vi":[
 				{
 					"title":"VIETNAM",
+					"coordinates":{
+						"x":"21.0300299",
+						"y":"105.8411105"
+					},
 					"location":"5th Floor, Nos 7 Tran Phu Street Dien Bien Ward, Ba Dinh District, Hanoi City, Vietnam",
 					"list_mail":[
 						{
@@ -341,6 +349,10 @@
 			"fr":[
 				{
 					"title":"VIETNAM",
+					"coordinates":{
+						"x":"21.0300299",
+						"y":"105.8411105"
+					},
 					"location":"5e étage, Nos 7 Tran Phu Street Dien Bien Ward, Ba Dinh District, Hanoi City, Vietnam",
 					"list_mail":[
 						{
@@ -374,6 +386,10 @@
 			"es":[
 				{
 					"title":"VIETNAM",
+					"coordinates":{
+						"x":"21.0300299",
+						"y":"105.8411105"
+					},
 					"location":"5to piso, calle Nos 7 Tran Phu Dien Bien Ward, distrito Ba Dinh, ciudad de Hanoi, Vietnam",
 					"list_mail":[
 						{
@@ -407,6 +423,10 @@
 			"zh":[
 				{
 					"title":"VIETNAM",
+					"coordinates":{
+						"x":"21.0300299",
+						"y":"105.8411105"
+					},
 					"location":"越南河内市巴定区Tran Phu Street Dien Bien Ward 7号5楼",
 					"list_mail":[
 						{
@@ -440,6 +460,10 @@
 			"ar":[
 				{
 					"title":"VIETNAM",
+					"coordinates":{
+						"x":"21.0300299",
+						"y":"105.8411105"
+					},
 					"location":"الطابق الخامس ، رقم 7 شارع تران فو ، دين بين وارد ، منطقة با دينه ، مدينة هانوي ، فيتنام",
 					"list_mail":[
 						{
