@@ -19,7 +19,7 @@
 		}
 	},
 	"video_home":{
-		"need_update":0,
+		"need_update":1,
 		"list_video":[
 			{
 				"title":"gallery_10",
@@ -142,7 +142,7 @@
 		}
 	},
 	"partner":{
-		"need_update":0,
+		"need_update":1,
 		"data":[
 			{
 				"title":"",
