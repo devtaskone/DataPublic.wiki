@@ -23,16 +23,16 @@
 		"need_update":1,
 		"list_video":[
 			{
-				"title":"gallery_10.mp4",
-				"link":"https://github.com/devtaskone/VideoFly/raw/master/gallery/video_no_des/gallery_10.mp4"
+				"title":"video_1.mp4",
+				"link":"https://github.com/devtaskone/VideoFly/raw/master/victory_app/video_home/video_1.mp4"
 			},
 			{
-				"title":"gallery_11.mp4",
-				"link":"https://github.com/devtaskone/VideoFly/raw/master/gallery/video_no_des/gallery_11.mp4"
+				"title":"video_2.mp4",
+				"link":"https://github.com/devtaskone/VideoFly/raw/master/victory_app/video_home/video_2.mp4"
 			},
 			{
-				"title":"gallery_12.mp4",
-				"link":"https://github.com/devtaskone/VideoFly/raw/master/gallery/video_no_des/gallery_12.mp4"
+				"title":"video_3.mp4",
+				"link":"https://github.com/devtaskone/VideoFly/raw/master/victory_app/video_home/video_3.mp4"
 			}
 		]},
 	"track_record":{
@@ -143,35 +143,35 @@
 		}
 	},
 	"partner":{
-		"need_update":0,
+		"need_update":1,
 		"data":[
 			{
-				"title":"",
-				"link":""
+				"title":"vaeco.png",
+				"link":"https://github.com/devtaskone/VideoFly/raw/master/victory_app/partner/vaeco.png"
 			},
 			{
-				"title":"",
-				"link":""
+				"title":"aerorganizer.png",
+				"link":"https://github.com/devtaskone/VideoFly/raw/master/victory_app/partner/aerorganizer.png"
 			},
 			{
-				"title":"",
-				"link":""
+				"title":"aac.png",
+				"link":"https://github.com/devtaskone/VideoFly/raw/master/victory_app/partner/aac.png"
 			},
 			{
-				"title":"",
-				"link":""
+				"title":"vietnam_airline.png",
+				"link":"https://github.com/devtaskone/VideoFly/raw/master/victory_app/partner/vietnam_airline.png"
 			},
 			{
-				"title":"",
-				"link":""
+				"title":"vietjet_air.png",
+				"link":"https://github.com/devtaskone/VideoFly/raw/master/victory_app/partner/vietjet_air.png"
 			},
 			{
-				"title":"",
-				"link":""
+				"title":"bamboo_airway.png",
+				"link":"https://github.com/devtaskone/VideoFly/raw/master/victory_app/partner/bamboo_airway.png"
 			},
 			{
-				"title":"",
-				"link":""
+				"title":"abc_management.png",
+				"link":"https://github.com/devtaskone/VideoFly/raw/master/victory_app/partner/abc_management.png"
 			}
 		]
 	},
