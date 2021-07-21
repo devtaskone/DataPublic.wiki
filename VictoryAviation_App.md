@@ -10,11 +10,11 @@
 			"link":"https://www.youtube.com/channel/UCVLBYaQKcbwarKioJmqJJaA"
 		},
 		"instagram":{
-			"enable":1,
+			"enable":0,
 			"link":"https://www.instagram.com/victoryaviation/"
 		},
 		"linkedin":{
-			"enable":1,
+			"enable":0,
 			"link":"https://www.linkedin.com/in/vaibhav-doshi-a942931b2"
 		}
 	},
