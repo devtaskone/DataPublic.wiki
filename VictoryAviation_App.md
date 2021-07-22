@@ -23,7 +23,7 @@
 		"need_update":1,
 		"list_video":[
 			{
-				"title":"video_1.mp4",
+				"title":"video_4.mp4",
 				"link":"https://github.com/devtaskone/VideoFly/raw/master/victory_app/video_home/video_1.mp4"
 			},
 			{
