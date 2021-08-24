@@ -1,7 +1,7 @@
 {
 "is_show_ads":"0",
-"app_id":"ca-app-pub-3940256099942544~3347511713",
-"banner_ad_unit_id":"ca-app-pub-3940256099942544/6300978111",
+"app_id":"ca-app-pub-4340838426994066~6706278187",
+"banner_ad_unit_id":"ca-app-pub-4340838426994066/1453951506",
 "url_app":"https://play.google.com/store/apps/details?id=com.gdl.comics",
 "is_show_notify":"0",
 "content_notify_vi":"Đã có bản thử nghiệm sửa lỗi liên quan đến mạng di động. Tải ngay tại đây!",
