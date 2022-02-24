@@ -1,5 +1,5 @@
 {
-	"data_version":"1",
+	"data_version":"2",
 	"social":{
 		"need_update":0,
 		"facebook":{
