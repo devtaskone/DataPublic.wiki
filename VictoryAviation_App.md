@@ -279,7 +279,7 @@
 						"x":"21.0300299",
 						"y":"105.8411105"
 					},
-					"location":"5th Floor, Nos 7 Tran Phu Street Dien Bien Ward, Ba Dinh District, Hanoi City, Vietnam",
+					"location":"5th Floor, Nos 24, lane 12, Dao Tan Street, Ba Dinh District, Hanoi City, Vietnam",
 					"list_mail":[
 						{
 							"mail":"ceo@victoryaviation.co"
@@ -316,7 +316,7 @@
 						"x":"21.0300299",
 						"y":"105.8411105"
 					},
-					"location":"5th Floor, Nos 7 Tran Phu Street Dien Bien Ward, Ba Dinh District, Hanoi City, Vietnam",
+					"location":"Tầng 5, số 24, ngõ 12, phố Đào Tấn, quận Ba Đình, thành phố Hà Nội, Việt Nam",
 					"list_mail":[
 						{
 							"mail":"ceo@victoryaviation.co"
@@ -353,7 +353,7 @@
 						"x":"21.0300299",
 						"y":"105.8411105"
 					},
-					"location":"5e étage, Nos 7 Tran Phu Street Dien Bien Ward, Ba Dinh District, Hanoi City, Vietnam",
+					"location":"5e étage, nos 24, voie 12, rue Dao Tan, district de Ba Dinh, ville de Hanoï, Vietnam",
 					"list_mail":[
 						{
 							"mail":"ceo@victoryaviation.co"
@@ -390,7 +390,7 @@
 						"x":"21.0300299",
 						"y":"105.8411105"
 					},
-					"location":"5to piso, calle Nos 7 Tran Phu Dien Bien Ward, distrito Ba Dinh, ciudad de Hanoi, Vietnam",
+					"location":"5to piso, núm. 24, carril 12, calle Dao Tan, distrito de Ba Dinh, ciudad de Hanoi, Vietnam",
 					"list_mail":[
 						{
 							"mail":"ceo@victoryaviation.co"
@@ -427,7 +427,7 @@
 						"x":"21.0300299",
 						"y":"105.8411105"
 					},
-					"location":"越南河内市巴定区Tran Phu Street Dien Bien Ward 7号5楼",
+					"location":"越南河内市巴亭区道谭街12巷24号5楼",
 					"list_mail":[
 						{
 							"mail":"ceo@victoryaviation.co"
@@ -464,7 +464,7 @@
 						"x":"21.0300299",
 						"y":"105.8411105"
 					},
-					"location":"الطابق الخامس ، رقم 7 شارع تران فو ، دين بين وارد ، منطقة با دينه ، مدينة هانوي ، فيتنام",
+					"location":"الطابق الخامس ، رقم 24 ، الممر 12 ، شارع داو تان ، منطقة با دينه ، مدينة هانوي ، فيتنام",
 					"list_mail":[
 						{
 							"mail":"ceo@victoryaviation.co"
