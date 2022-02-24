@@ -270,7 +270,7 @@
 		}
 	},
 	"contact_us":{
-		"need_update":0,
+		"need_update":1,
 		"data":{
 			"en":[
 				{
