@@ -3,7 +3,7 @@
 "app_id":"ca-app-pub-4340838426994066~6706278187",
 "banner_ad_unit_id":"ca-app-pub-4340838426994066/1453951506",
 "url_app":"https://play.google.com/store/apps/details?id=com.gdl.comics",
-"is_show_notify":"1",
+"is_show_notify":"0",
 "content_notify_vi":"Đã có lỗi xảy ra. Chúng tôi sẽ cố gắng sửa chưa trong thời gian ngắn nhất.",
 "content_notify_en":"An error has occurred. We will try to fix it as soon as possible.",
 "is_show_button_notify":"0",
